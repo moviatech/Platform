@@ -1,0 +1,1 @@
+create unique index investor_ledger_share_supplement_idx on public.investor_ledger_entries (reservation_id, allocation_id) where type = 'ADJUSTMENT' and reversal_of is null and metadata ->> 'source' = 'share_supplement';
